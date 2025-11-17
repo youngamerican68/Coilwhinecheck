@@ -1,0 +1,309 @@
+.container {
+  min-height: 100vh;
+  background-color: #f7fafc;
+  padding: 24px;
+}
+
+.loading,
+.errorContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.spinner {
+  width: 64px;
+  height: 64px;
+  border: 6px solid #e2e8f0;
+  border-radius: 50%;
+  border-top-color: #4299e1;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 24px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading p {
+  font-size: 18px;
+  color: #718096;
+}
+
+.errorContainer h2 {
+  font-size: 32px;
+  color: #2d3748;
+  margin: 0 0 12px 0;
+}
+
+.errorContainer p {
+  font-size: 16px;
+  color: #718096;
+  margin: 0 0 24px 0;
+}
+
+.homeButton {
+  padding: 12px 24px;
+  background-color: #4299e1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.homeButton:hover {
+  background-color: #3182ce;
+}
+
+.header {
+  max-width: 900px;
+  margin: 0 auto 32px;
+}
+
+.backButton {
+  padding: 8px 16px;
+  background-color: white;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #4a5568;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 16px;
+}
+
+.backButton:hover {
+  background-color: #f7fafc;
+  border-color: #4299e1;
+  color: #4299e1;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #2d3748;
+  margin: 0 0 8px 0;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #718096;
+  margin: 0;
+}
+
+.main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.summaryCard {
+  background-color: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  margin-bottom: 24px;
+}
+
+.summaryHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.confidence {
+  flex: 1;
+  min-width: 200px;
+}
+
+.confidenceLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: #718096;
+  margin-bottom: 4px;
+}
+
+.confidenceValue {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.confidenceBar {
+  height: 12px;
+  background-color: #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.confidenceFill {
+  height: 100%;
+  background: linear-gradient(90deg, #4299e1, #667eea);
+  transition: width 0.6s ease;
+}
+
+.diagnosis h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0 0 16px 0;
+}
+
+.diagnosisText {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #4a5568;
+  margin: 0;
+}
+
+.card {
+  background-color: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  margin-bottom: 24px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.cardTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0 0 16px 0;
+}
+
+.cardText {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4a5568;
+  margin: 0;
+}
+
+.warrantyBox {
+  background-color: #f7fafc;
+  padding: 20px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.warrantyText {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #2d3748;
+  margin: 0;
+  font-family: 'Courier New', monospace;
+}
+
+.hint {
+  font-size: 14px;
+  color: #718096;
+  margin: 0;
+}
+
+.copyButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background-color: #4299e1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.copyButton:hover {
+  background-color: #3182ce;
+}
+
+.buttonIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.technicalGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.metric {
+  padding: 16px;
+  background-color: #f7fafc;
+  border-radius: 8px;
+}
+
+.metricLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: #718096;
+  margin-bottom: 6px;
+}
+
+.metricValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2d3748;
+}
+
+.actions {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.pdfButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background-color: #48bb78;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pdfButton:hover {
+  background-color: #38a169;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(72, 187, 120, 0.4);
+}
+
+.disclaimer {
+  padding: 20px;
+  background-color: #fef5e7;
+  border-left: 4px solid #ed8936;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #2d3748;
+}
+
+.disclaimer p {
+  margin: 0;
+}
